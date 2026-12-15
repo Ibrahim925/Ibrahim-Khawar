@@ -6,8 +6,82 @@
 		<title>Ibrahim Khawar | Builds</title>
 		<link rel="icon" type="image/x-icon" href="../favicon.ico" />
 		<link rel="stylesheet" href="../styles.css" />
-	<meta name="description" content="Projects by Ibrahim Khawar in neural signal processing, gait monitoring, machine learning, data migration and prosthetics." />
-    </head>
+		<meta name="description" content="Projects by Ibrahim Khawar in neural signal processing, gait monitoring, machine learning, data migration and prosthetics." />
+		<style>
+			/* Keep the project text and its photo together in the numbered list. */
+			.ledger li.with-photo {
+				grid-template-columns: 44px minmax(0, 1fr) 34%;
+				align-items: start;
+			}
+
+			.project-photo a {
+				position: relative;
+				display: block;
+				cursor: zoom-in;
+			}
+
+			.project-photo img {
+				height: auto;
+			}
+
+			.project-photo .expand {
+				position: absolute;
+				right: 7px;
+				bottom: 7px;
+				padding: 6px;
+				background: rgba(255, 255, 255, 0.92);
+				color: var(--ink);
+				border-radius: 50%;
+			}
+
+			.project-photo a:hover .expand,
+			.project-photo a:focus-visible .expand {
+				background: var(--navy);
+				color: white;
+			}
+
+			.project-photo figcaption,
+			.project-view figcaption {
+				margin: 8px 0 0;
+				color: var(--muted);
+				font-size: 0.93rem;
+				line-height: 1.4;
+				text-align: center;
+				font-style: italic;
+			}
+
+			.project-view {
+				height: 100dvh;
+				padding: 60px 16px 24px;
+			}
+
+			.project-view figure {
+				margin: 0;
+				max-width: 100%;
+			}
+
+			.project-view img {
+				margin: auto;
+				max-width: 100%;
+				max-height: calc(100vh - 132px);
+				max-height: calc(100dvh - 132px);
+				width: auto;
+				height: auto;
+			}
+
+			html:has(.project-view[open]) {
+				overflow: hidden;
+			}
+
+			@media (max-width: 860px) {
+				.ledger li.with-photo { grid-template-columns: minmax(0, 1fr); }
+				.project-photo {
+					width: min(100%, 480px);
+					margin: 12px auto 0;
+				}
+			}
+		</style>
+	</head>
 	<body>
 		<div class="page body-copy">
 			<header class="masthead">
@@ -49,13 +123,22 @@
                             
                         </div>
                     </li>
-                    <li id="gait">
+                    <li id="gait" class="with-photo">
                         <div class="ledger-index" aria-hidden="true"></div>
                         <div>
                             <h2 class="build-title">Gait analysis at Holland Bloorview</h2>
                             <p class="build-description">At the PROPEL Lab in Toronto, I developed an algorithm that detects gait events and estimates stride timing even when the two ankle sensors sit at different angles. I built the iOS software to collect, process and display data from the Movella DOT sensors. I ran user tests and helped rehabilitation researchers collect clinical gait data.</p>
                             <div class="inline-links"><a href="https://hollandbloorview.ca/research-education/bloorview-research-institute/research-centres-labs/propel-lab" target="_blank" rel="noreferrer">PROPEL Lab</a></div>
                         </div>
+                        <figure class="snapshot project-photo">
+                            <a href="images/gait-sensors.webp" aria-label="Enlarge gait lab photo">
+                                <img src="images/gait-sensors.webp" width="1024" height="768" alt="Motion sensors attached to both ankles with blue straps in the gait lab." loading="lazy" decoding="async" />
+                                <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                                    <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
+                                </svg>
+                            </a>
+                            <figcaption>Ankle sensors during a gait test.</figcaption>
+                        </figure>
                     </li>
                     <li id="stan">
                         <div class="ledger-index" aria-hidden="true"></div>
@@ -73,13 +156,22 @@
                             
                         </div>
                     </li>
-                    <li id="pocket">
+                    <li id="pocket" class="with-photo">
                         <div class="ledger-index" aria-hidden="true"></div>
                         <div>
                             <h2 class="build-title">Pocket Prosthetic</h2>
                             <p class="build-description">I built a Swift app that uses ARKit and iPhone LiDAR to make a 3D model of a residual limb. I wrote a TypeScript backend for sharing the model with a prosthetist. Pocket Prosthetic was one of 14 prize-winning projects among 85 entries at Hack the 6ix 2024. A separate iPhone test build exported and reloaded OBJ files in all 20 trials. Mesh conversion, export and reload took a median of 49.9 ms, excluding scan time.</p>
                             <div class="inline-links"><a href="https://github.com/Ibrahim925/pocket-prosthetic" target="_blank" rel="noreferrer">GitHub</a> <span aria-hidden="true">&middot;</span> <a href="https://devpost.com/software/pocket-prosthetic" target="_blank" rel="noreferrer">Award and project</a></div>
                         </div>
+                        <figure class="snapshot project-photo">
+                            <a href="images/hack-the-6ix.webp" aria-label="Enlarge Hack the 6ix photo">
+                                <img src="images/hack-the-6ix.webp" width="1024" height="683" alt="Two participants pose in a lecture hall at Hack the 6ix." loading="lazy" decoding="async" />
+                                <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                                    <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
+                                </svg>
+                            </a>
+                            <figcaption>Hack the 6ix, 2024.</figcaption>
+                        </figure>
                     </li>
                     <li id="heat">
                         <div class="ledger-index" aria-hidden="true"></div>
@@ -89,7 +181,7 @@
                             <div class="inline-links"><a href="https://drive.google.com/file/d/13_mV8QIK9et7CNBK_AAbZibdZFb1-7HL/view" target="_blank" rel="noreferrer">Manuscript</a> <span aria-hidden="true">&middot;</span> <a href="https://www.stemfellowship.org/hsbdc-projects/leveraging-generative-ai-and-data-cybersecurity-to-conserve-and-foster-local-biodiversity" target="_blank" rel="noreferrer">Conference</a> <span aria-hidden="true">&middot;</span> <a href="https://onlineinnovationsjournal.com/streams/scholarship-of-online-teaching-and-learning/2096b5fa7c4e2b49.html" target="_blank" rel="noreferrer">Citing article</a></div>
                         </div>
                     </li>
-                    <li>
+                    <li id="carnet" class="with-photo">
 						<div class="ledger-index" aria-hidden="true"></div>
 						<div>
 							<h2 class="build-title">CarNET</h2>
@@ -103,6 +195,15 @@
 								<a href="https://www.youtube.com/watch?v=OQc2nDcDOro" target="_blank" rel="noreferrer">Demo</a>
 							</div>
 						</div>
+						<figure class="snapshot project-photo">
+							<a href="images/carnet.webp" aria-label="Enlarge CarNET prototype photo">
+								<img src="images/carnet.webp" width="1024" height="768" alt="A phone mounted on a small wheeled vehicle on a paper track." loading="lazy" decoding="async" />
+								<svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+									<path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
+								</svg>
+							</a>
+							<figcaption>The CarNET test vehicle.</figcaption>
+						</figure>
 					</li>
 					<li>
 						<div class="ledger-index" aria-hidden="true"></div>
@@ -161,6 +262,42 @@
 				</footer>
 			</main>
 		</div>
+		<dialog id="project-view" class="lightbox project-view" aria-labelledby="project-caption">
+			<figure>
+				<figcaption id="project-caption"></figcaption>
+			</figure>
+			<button type="button" class="lightbox-button lightbox-close" aria-label="Close photo" autofocus>&times;</button>
+		</dialog>
+
+		<script>
+			(function () {
+				const viewer = document.getElementById("project-view");
+				if (!viewer || typeof viewer.showModal !== "function") return;
+
+				const photo = new Image();
+				const caption = document.getElementById("project-caption");
+				caption.before(photo);
+
+				// The links still open the images when native dialogs are unavailable.
+				document.querySelectorAll(".project-photo a").forEach(function (link) {
+					link.addEventListener("click", function (event) {
+						if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+						event.preventDefault();
+						photo.alt = link.querySelector("img").alt;
+						photo.src = link.href;
+						caption.textContent = link.closest("figure").querySelector("figcaption").textContent;
+						viewer.showModal();
+					});
+				});
+
+				viewer.querySelector("button").addEventListener("click", function () {
+					viewer.close();
+				});
+				viewer.addEventListener("click", function (event) {
+					if (event.target === viewer) viewer.close();
+				});
+			})();
+		</script>
 		<script src="../nav.js"></script>
 	</body>
 </html>
