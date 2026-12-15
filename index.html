@@ -4,9 +4,16 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>Ibrahim Khawar</title>
+        <meta name="description" content="University of Toronto Engineering Science student working on EEG neurofeedback, gait analysis and software for AI agents. Interested in robotics and machine learning." />
 		<link rel="icon" type="image/x-icon" href="favicon.ico" />
 		<link rel="stylesheet" href="styles.css" />
-	</head>
+	<style>
+            .work-links { margin: -8px 0 26px; }
+            @media (max-width: 860px) {
+                .intro-grid > .side-col { order: 0; }
+            }
+        </style>
+    </head>
 	<body>
 		<div class="page body-copy">
 			<header class="masthead">
@@ -39,21 +46,23 @@
 			<main>
 				<section class="intro-grid">
 					<div class="intro-copy">
-						<p>Welcome to my crevice of the interwebs. I'm Ibrahim. Nice to meet you!</p>
+						<p>Hi, I’m Ibrahim. I’m a second-year <a class="accent-link" href="https://engsci.utoronto.ca/">Engineering Science</a> student at the University of Toronto and a <a class="accent-link" href="https://schulichleaders.com/">Schulich Leader Scholar</a>. I’m interested in machine learning, robotics and neural signals.</p>
 
-						<p>I like to optimize for excellence. To me, this means directing my habits, projects, standards, and environment toward becoming better each day. It means learning through failure to sharpen my ability, depth, and character so success becomes a byproduct rather than the goal.</p>
+						<div class="inline-links work-links"><a href="building/index.html">Selected work</a> <span aria-hidden="true">&middot;</span> <a href="Ibrahim-Khawar-CV.pdf" target="_blank" rel="noreferrer">Résumé (PDF)</a></div>
 
-						<p>In high school, I did a variety of things. When I was 14, I interned at <a class="accent-link" href="https://www.logisense.com/" target="_blank" rel="noreferrer">LogiSense</a> as a software engineer, where much of my work revolved around data onboarding. After this internship, I founded a tech startup called <span class="accent-text">Tablingos</span>. The core product was a SaaS through which businesses could easily create secure data pipelines for normalization and integration. I received funding from <span class="accent-text">Microsoft</span> to pursue this venture.</p>
+						<p>At <a class="accent-link" href="building/index.html#eeg">NeurotechUofT</a>, I work on EEG neurofeedback with researchers at the Krembil Brain Institute. I clean the recordings and measure how much power the signal has in each frequency band.</p>
 
-						<p>I then became increasingly interested in how technology could directly improve human lives. I worked in Dr. Jan Andrysek's <a class="accent-link" href="https://hollandbloorview.ca/research-education/bloorview-research-institute/research-centres-labs/propel-lab" target="_blank" rel="noreferrer">PROPEL Lab</a> as a software engineer and researcher. I developed an algorithm for an iOS app to enable accurate out-of-clinic gait monitoring and rehabilitation. Being a part of a team dedicated to empowering people with independence was a deeply transformative experience.</p>
+						<p>At <a class="accent-link" href="building/index.html#gait">Holland Bloorview’s PROPEL Lab</a> in Toronto, I wrote an algorithm to detect steps and estimate stride timing from two ankle sensors. The tricky part was getting it to work even when someone put the sensors on at a different angle each morning.</p>
 
-						<p>After spending time with mobility technology, I built an iOS app called <span class="accent-text">Pocket Prosthetic</span> capable of scanning residual limbs with mobile LiDAR to ultimately produce molds for fitted prosthetics. I won Toronto's largest hackathon, Hack the 6ix, with this project.</p>
+						<p>I’d like to explore a similar question in robotics. How well does a controller trained in simulation work when it has to rely on real sensors?</p>
 
-						<p>I've also interned at <span class="accent-text">Nokia</span> as a software engineer on their security team. I am now a <a class="accent-link" href="https://schulichleaders.com/" target="_blank" rel="noreferrer">Schulich Scholar</a> studying <a class="accent-link" href="https://engsci.utoronto.ca/" target="_blank" rel="noreferrer">Engineering Science at the University of Toronto</a>.</p>
+						<p>I spent the summer of 2026 at <a class="accent-link" href="building/index.html#stan">Stan AI</a>, where I built a way for an AI agent to reuse plans that had worked before. That cut inference cost and latency by nearly 30% each.</p>
 
-                        <p>Most recently, I interned at STAN AI as an AI researcher and engineer. I've helped design and implement complete RAG systems, build self-improving harness loops, and optimize agents to be more time and cost-efficient.</p>
+						<p>At 14, I interned at <a class="accent-link" href="https://www.logisense.com/">LogiSense</a>, where I worked on data imports. That experience led me to found <a class="accent-link" href="building/index.html#tablingos">Tablingos</a>, a data migration platform funded by Microsoft.</p>
 
-						<p>Outside of this, I enjoy watching theatre, acting in theatre, photography, MMA, swimming, magic tricks, bodybuilding, and being happy.</p>
+						<p>I’ve also worked on Nokia’s security team and built <a class="accent-link" href="building/index.html#pocket">Pocket Prosthetic</a>, an iPhone app for scanning residual limbs.</p>
+
+						<p>Outside of work, I perform in Skule Nite, teach programming through <a class="accent-link" href="https://oakvillecoders.ca/">Oakville Coders</a> and take <a class="accent-link" href="photos/index.html">photos</a>. I’m into swimming, MMA and magic tricks.</p>
 					</div>
 
 					<aside class="side-col">
@@ -150,3 +159,4 @@
 		<script src="nav.js"></script>
 	</body>
 </html>
+
