@@ -80,6 +80,21 @@
 					margin: 12px auto 0;
 				}
 			}
+
+			/* The wide pipeline sits below the description at every screen size. */
+			.project-diagram {
+				width: 100%;
+				margin: 18px 0 0;
+			}
+
+			.project-diagram a {
+				padding: clamp(10px, 2vw, 24px) clamp(8px, 2.5vw, 32px);
+			}
+
+			.project-diagram .expand {
+				right: 0;
+				bottom: 0;
+			}
 		</style>
 	</head>
 	<body>
@@ -153,7 +168,15 @@
                         <div>
                             <h2 class="build-title">Tablingos</h2>
                             <p class="build-description">I founded Tablingos, a data migration platform funded by Microsoft, to help teams import CSV files in different formats. I built TypeScript and Python services with Redis queues and background workers. My rules engine checked dependencies across files and flagged errors by row. Parallel processing and optimized file I/O let us process over 100 million rows in under two minutes.</p>
-                            
+                            <figure class="snapshot project-photo project-diagram">
+                                <a href="images/tablingos-workflow.png" aria-label="Enlarge Tablingos data pipeline diagram">
+                                    <img src="images/tablingos-workflow.png" width="3200" height="1103" loading="lazy" decoding="async" alt="Tablingos validates and transforms incoming files, then exports the results to cloud storage, databases or webhooks." />
+                                    <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                                        <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
+                                    </svg>
+                                </a>
+                                <figcaption>Tablingos data pipeline — ingestion, validation, transformation and export.</figcaption>
+                            </figure>
                         </div>
                     </li>
                     <li id="pocket" class="with-photo">
@@ -266,7 +289,7 @@
 			<figure>
 				<figcaption id="project-caption"></figcaption>
 			</figure>
-			<button type="button" class="lightbox-button lightbox-close" aria-label="Close photo" autofocus>&times;</button>
+			<button type="button" class="lightbox-button lightbox-close" aria-label="Close image" autofocus>&times;</button>
 		</dialog>
 
 		<script>
