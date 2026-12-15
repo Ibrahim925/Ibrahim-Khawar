@@ -96,6 +96,7 @@
 				bottom: 0;
 			}
 		</style>
+		<script defer src="../analytics.js"></script>
 	</head>
 	<body>
 		<div class="page body-copy">
@@ -108,13 +109,13 @@
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<a class="nav-primary" href="../photos/index.html">Photos</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
-					<a href="../Ibrahim-Khawar-CV.pdf" target="_blank" rel="noreferrer">Resume</a>
+					<a href="../Ibrahim-Khawar-CV.pdf" data-metric="Resume click" target="_blank" rel="noreferrer">Resume</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<a href="https://twitter.com/_ibrahimkhawar" target="_blank" rel="noreferrer">Twitter</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<a href="https://www.linkedin.com/in/ibrahim-khawar-24873a215" target="_blank" rel="noreferrer">LinkedIn</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
-					<a href="https://github.com/Ibrahim925" target="_blank" rel="noreferrer">GitHub</a>
+					<a href="https://github.com/Ibrahim925" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<span class="webring">
 						<a href="https://WebRing.skule.ca/#https://www.ibrahimkhawar.com?nav=prev" aria-label="Previous site in the SKULE WebRing">&lsaquo;</a>
@@ -143,10 +144,10 @@
                         <div>
                             <h2 class="build-title">Gait analysis at Holland Bloorview</h2>
                             <p class="build-description">At the PROPEL Lab in Toronto, I developed an algorithm that detects gait events and estimates stride timing even when the two ankle sensors sit at different angles. I built the iOS software to collect, process and display data from the Movella DOT sensors. I ran user tests and helped rehabilitation researchers collect clinical gait data.</p>
-                            <div class="inline-links"><a href="https://hollandbloorview.ca/research-education/bloorview-research-institute/research-centres-labs/propel-lab" target="_blank" rel="noreferrer">PROPEL Lab</a></div>
+                            <div class="inline-links"><a href="https://hollandbloorview.ca/research-education/bloorview-research-institute/research-centres-labs/propel-lab" data-metric="Project - PROPEL Lab" target="_blank" rel="noreferrer">PROPEL Lab</a></div>
                         </div>
                         <figure class="snapshot project-photo">
-                            <a href="images/gait-sensors.webp" aria-label="Enlarge gait lab photo">
+                            <a href="images/gait-sensors.webp" data-metric="Photo - Gait analysis" aria-label="Enlarge gait lab photo">
                                 <img src="images/gait-sensors.webp" width="1024" height="768" alt="Motion sensors attached to both ankles with blue straps in the gait lab." loading="lazy" decoding="async" />
                                 <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
                                     <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
@@ -169,7 +170,7 @@
                             <h2 class="build-title">Tablingos</h2>
                             <p class="build-description">I founded Tablingos, a data migration platform funded by Microsoft, to help teams import CSV files in different formats. I built TypeScript and Python services with Redis queues and background workers. My rules engine checked dependencies across files and flagged errors by row. Parallel processing and optimized file I/O let us process over 100 million rows in under two minutes.</p>
                             <figure class="snapshot project-photo project-diagram">
-                                <a href="images/tablingos-workflow.png" aria-label="Enlarge Tablingos data pipeline diagram">
+                                <a href="images/tablingos-workflow.png" data-metric="Diagram - Tablingos" aria-label="Enlarge Tablingos data pipeline diagram">
                                     <img src="images/tablingos-workflow.png" width="3200" height="1103" loading="lazy" decoding="async" alt="Tablingos validates and transforms incoming files, then exports the results to cloud storage, databases or webhooks." />
                                     <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
                                         <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
@@ -184,10 +185,10 @@
                         <div>
                             <h2 class="build-title">Pocket Prosthetic</h2>
                             <p class="build-description">I built a Swift app that uses ARKit and iPhone LiDAR to make a 3D model of a residual limb. I wrote a TypeScript backend for sharing the model with a prosthetist. Pocket Prosthetic was one of 14 prize-winning projects among 85 entries at Hack the 6ix 2024. A separate iPhone test build exported and reloaded OBJ files in all 20 trials. Mesh conversion, export and reload took a median of 49.9 ms, excluding scan time.</p>
-                            <div class="inline-links"><a href="https://github.com/Ibrahim925/pocket-prosthetic" target="_blank" rel="noreferrer">GitHub</a> <span aria-hidden="true">&middot;</span> <a href="https://devpost.com/software/pocket-prosthetic" target="_blank" rel="noreferrer">Award and project</a></div>
+                            <div class="inline-links"><a href="https://github.com/Ibrahim925/pocket-prosthetic" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a> <span aria-hidden="true">&middot;</span> <a href="https://devpost.com/software/pocket-prosthetic" data-metric="Award - Pocket Prosthetic" target="_blank" rel="noreferrer">Award and project</a></div>
                         </div>
                         <figure class="snapshot project-photo">
-                            <a href="images/hack-the-6ix.webp" aria-label="Enlarge Hack the 6ix photo">
+                            <a href="images/hack-the-6ix.webp" data-metric="Photo - Pocket Prosthetic" aria-label="Enlarge Hack the 6ix photo">
                                 <img src="images/hack-the-6ix.webp" width="1024" height="683" alt="Two participants pose in a lecture hall at Hack the 6ix." loading="lazy" decoding="async" />
                                 <svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
                                     <path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
@@ -201,7 +202,7 @@
                         <div>
                             <h2 class="build-title">Urban heat islands and monarch butterflies</h2>
                             <p class="build-description">In high school, I used public biodiversity and environmental data to study how urban heat islands relate to monarch butterfly populations. My teammates and I presented our work at STEM Fellowship’s 2024 Canada East Conference and received the CCUNESCO Award. An article in the International Journal on Innovations in Online Education later cited our manuscript.</p>
-                            <div class="inline-links"><a href="https://drive.google.com/file/d/13_mV8QIK9et7CNBK_AAbZibdZFb1-7HL/view" target="_blank" rel="noreferrer">Manuscript</a> <span aria-hidden="true">&middot;</span> <a href="https://www.stemfellowship.org/hsbdc-projects/leveraging-generative-ai-and-data-cybersecurity-to-conserve-and-foster-local-biodiversity" target="_blank" rel="noreferrer">Conference</a> <span aria-hidden="true">&middot;</span> <a href="https://onlineinnovationsjournal.com/streams/scholarship-of-online-teaching-and-learning/2096b5fa7c4e2b49.html" target="_blank" rel="noreferrer">Citing article</a></div>
+                            <div class="inline-links"><a href="https://drive.google.com/file/d/13_mV8QIK9et7CNBK_AAbZibdZFb1-7HL/view" data-metric="Research manuscript" target="_blank" rel="noreferrer">Manuscript</a> <span aria-hidden="true">&middot;</span> <a href="https://www.stemfellowship.org/hsbdc-projects/leveraging-generative-ai-and-data-cybersecurity-to-conserve-and-foster-local-biodiversity" data-metric="Research conference" target="_blank" rel="noreferrer">Conference</a> <span aria-hidden="true">&middot;</span> <a href="https://onlineinnovationsjournal.com/streams/scholarship-of-online-teaching-and-learning/2096b5fa7c4e2b49.html" data-metric="Research citation" target="_blank" rel="noreferrer">Citing article</a></div>
                         </div>
                     </li>
                     <li id="carnet" class="with-photo">
@@ -213,13 +214,13 @@
 								actions so nearby systems can respond earlier and more safely.
 							</p>
 							<div class="inline-links">
-								<a href="https://github.com/Ibrahim925/CarNET" target="_blank" rel="noreferrer">GitHub</a>
+								<a href="https://github.com/Ibrahim925/CarNET" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a>
 								<span aria-hidden="true">&middot;</span>
-								<a href="https://www.youtube.com/watch?v=OQc2nDcDOro" target="_blank" rel="noreferrer">Demo</a>
+								<a href="https://www.youtube.com/watch?v=OQc2nDcDOro" data-metric="Demo - CarNET" target="_blank" rel="noreferrer">Demo</a>
 							</div>
 						</div>
 						<figure class="snapshot project-photo">
-							<a href="images/carnet.webp" aria-label="Enlarge CarNET prototype photo">
+							<a href="images/carnet.webp" data-metric="Photo - CarNET" aria-label="Enlarge CarNET prototype photo">
 								<img src="images/carnet.webp" width="1024" height="768" alt="A phone mounted on a small wheeled vehicle on a paper track." loading="lazy" decoding="async" />
 								<svg class="expand" aria-hidden="true" width="27" height="27" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
 									<path d="M9 2h5v5M14 2L9 7M7 14H2V9M2 14l5-5" />
@@ -236,7 +237,7 @@
 								A self-hosted, mobile-first dashboard for watching and steering live omp coding-agent sessions from your phone. Drive a running agent, answer what it's stuck on, or kick off a new session from any browser on your tailnet.
 							</p>
 							<div class="inline-links">
-								<a href="https://github.com/Ibrahim925/omp-plug" target="_blank" rel="noreferrer">GitHub</a>
+								<a href="https://github.com/Ibrahim925/omp-plug" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a>
 							</div>
 						</div>
 					</li>
@@ -248,7 +249,7 @@
 								Every meal tracking app I've used is either too complex or inaccurate. I made one that makes meal tracking as simple as writing logs in an apple note, and uses LLMs and search to automatically extract accurate nutrition information.
 							</p>
 							<div class="inline-links">
-								<a href="https://sparklog.pro" target="_blank" rel="noreferrer">Website</a>
+								<a href="https://sparklog.pro" data-metric="Project - Sparklog" target="_blank" rel="noreferrer">Website</a>
 							</div>
 						</div>
 					</li>
@@ -261,7 +262,7 @@
 								retracing their steps and searching for misplaced essentials. Presented at Hack the North.
 							</p>
 							<div class="inline-links">
-								<a href="https://github.com/fiona-cai/hack-the-north" target="_blank" rel="noreferrer">GitHub</a>
+								<a href="https://github.com/fiona-cai/hack-the-north" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a>
 							</div>
 						</div>
 					</li>
@@ -273,7 +274,7 @@
 								Gen Z communication is riddled with brain rot. I made a Chrome extension that acts as Grammarly for brain rot by suggesting better alternatives and giving feedback.
 							</p>
 							<div class="inline-links">
-								<a href="https://github.com/Ibrahim925/no-rot" target="_blank" rel="noreferrer">GitHub</a>
+								<a href="https://github.com/Ibrahim925/no-rot" data-metric="GitHub click" target="_blank" rel="noreferrer">GitHub</a>
 							</div>
 						</div>
 					</li>
@@ -283,6 +284,12 @@
 					<span>2026 &copy; Ibrahim Khawar</span>
 					<span>Toronto, Canada</span>
 				</footer>
+				<details class="site-privacy">
+					<summary>Privacy</summary>
+					<p>I use <a href="https://umami.is/privacy" target="_blank" rel="noreferrer">Umami</a> to count visits and clicks on my résumé, GitHub and project links without cookies. Umami receives the page path and referring site. It uses your IP address and browser information to group visits and estimate your location.</p>
+					<label hidden><input type="checkbox" id="exclude-visits" autocomplete="off" /> Exclude my visits in this browser</label>
+					<span role="status"></span>
+				</details>
 			</main>
 		</div>
 		<dialog id="project-view" class="lightbox project-view" aria-labelledby="project-caption">
