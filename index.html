@@ -7,13 +7,49 @@
         <meta name="description" content="University of Toronto Engineering Science student working on EEG neurofeedback, gait analysis and software for AI agents. Interested in robotics and machine learning." />
 		<link rel="icon" type="image/x-icon" href="favicon.ico" />
 		<link rel="stylesheet" href="styles.css" />
-	<style>
-            .work-links { margin: -8px 0 26px; }
-            @media (max-width: 860px) {
-                .intro-grid > .side-col { order: 0; }
-            }
-        </style>
-    </head>
+		<style>
+			.intro-copy { min-width: 0; }
+			.intro-copy .availability { margin-top: -12px; }
+			.intro-copy .section-label { margin: 34px 0 14px; }
+			.selected-work { margin: 0; border-bottom: 1px solid var(--rule); }
+			.selected-work dt {
+				border-top: 1px solid var(--rule);
+				padding-top: 12px;
+				font-size: 1.12rem;
+				font-weight: 600;
+			}
+			.selected-work .years {
+				color: var(--muted);
+				font-size: 0.92rem;
+				font-variant-numeric: lining-nums;
+				font-weight: 400;
+				white-space: nowrap;
+			}
+			.selected-work dd {
+				margin: 2px 0 14px;
+				font-size: 1.05rem;
+				line-height: 1.5;
+			}
+			.project-links { display: inline-block; max-width: 100%; font-size: 0.95rem; }
+			.project-links a { color: var(--navy); }
+			.work-links { margin: 14px 0 0; gap: 4px 12px; }
+			.work-links a { padding: 4px 0; }
+			@media (max-width: 860px) {
+				.intro-grid > .side-col { order: 0; }
+			}
+			@media (max-width: 640px) {
+				.masthead { margin-bottom: 28px; }
+				.has-js .nav-overlay { overflow-y: auto; align-items: safe center; }
+				.intro-copy .section-label { margin-top: 28px; }
+				.work-links { font-size: 0.75rem; letter-spacing: 0.1em; gap: 4px 8px; }
+				.project-links { display: block; margin-top: 4px; }
+			}
+			@media (max-width: 360px) {
+				.work-links { gap: 4px 5px; letter-spacing: 0.05em; }
+				.has-js .masthead-nav { column-gap: 8px; }
+			}
+		</style>
+	</head>
 	<body>
 		<div class="page body-copy">
 			<header class="masthead">
@@ -26,6 +62,8 @@
 					<a class="nav-primary" href="photos/index.html">Photos</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<a href="Ibrahim-Khawar-CV.pdf" target="_blank" rel="noreferrer">Resume</a>
+					<span class="nav-dot" aria-hidden="true">&middot;</span>
+					<a href="mailto:ibrahim.khawar@icloud.com">Email</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
 					<a href="https://twitter.com/_ibrahimkhawar" target="_blank" rel="noreferrer">Twitter</a>
 					<span class="nav-dot" aria-hidden="true">&middot;</span>
@@ -48,21 +86,66 @@
 					<div class="intro-copy">
 						<p>Hi, I’m Ibrahim. I’m a second-year <a class="accent-link" href="https://engsci.utoronto.ca/">Engineering Science</a> student at the University of Toronto and a <a class="accent-link" href="https://schulichleaders.com/">Schulich Leader Scholar</a>. I’m interested in machine learning, robotics and neural signals.</p>
 
-						<div class="inline-links work-links"><a href="building/index.html">Selected work</a> <span aria-hidden="true">&middot;</span> <a href="Ibrahim-Khawar-CV.pdf" target="_blank" rel="noreferrer">Résumé (PDF)</a></div>
+						<p class="availability"><strong>I’m looking for research and engineering opportunities for summer 2027.</strong></p>
 
-						<p>At <a class="accent-link" href="building/index.html#eeg">NeurotechUofT</a>, I work on EEG neurofeedback with researchers at the Krembil Brain Institute. I clean the recordings and measure how much power the signal has in each frequency band.</p>
+						<section aria-labelledby="selected-work">
+							<h2 class="section-label" id="selected-work">Selected work</h2>
+							<dl class="selected-work">
+								<dt>
+									<a class="accent-link" href="building/index.html#stan">Stan AI</a>
+									<span class="years">&middot; 2026</span>
+								</dt>
+								<dd>Built an AI agent memory system that reduced inference cost and latency by nearly 30% each.</dd>
 
-						<p>At <a class="accent-link" href="building/index.html#gait">Holland Bloorview’s PROPEL Lab</a> in Toronto, I wrote an algorithm to detect steps and estimate stride timing from two ankle sensors. The tricky part was getting it to work even when someone put the sensors on at a different angle each morning.</p>
+								<dt>
+									<a class="accent-link" href="building/index.html#tablingos">Tablingos</a>
+									<span class="years">&middot; 2022–2025</span>
+								</dt>
+								<dd>Founded and built a data migration platform. Processing over 100 million rows took under two minutes.</dd>
 
-						<p>I’d like to explore a similar question in robotics. How well does a controller trained in simulation work when it has to rely on real sensors?</p>
+								<dt>
+									<a class="accent-link" href="building/index.html#pocket">Pocket Prosthetic</a>
+									<span class="years">&middot; 2024</span>
+								</dt>
+								<dd>
+									Built an award-winning iPhone LiDAR app for prosthetic fittings.
+									<span class="project-links">
+										<a href="https://github.com/Ibrahim925/pocket-prosthetic" target="_blank" rel="noreferrer">GitHub</a>
+										<span aria-hidden="true">&middot;</span>
+										<a href="https://devpost.com/software/pocket-prosthetic" target="_blank" rel="noreferrer">Hack the 6ix Award</a>
+									</span>
+								</dd>
+							</dl>
+							<div class="inline-links work-links">
+								<a href="building/index.html">All projects</a>
+								<span aria-hidden="true">&middot;</span>
+								<a href="Ibrahim-Khawar-CV.pdf" target="_blank" rel="noreferrer">Résumé (PDF)</a>
+								<span aria-hidden="true">&middot;</span>
+								<a href="mailto:ibrahim.khawar@icloud.com">Email</a>
+							</div>
+						</section>
 
-						<p>I spent the summer of 2026 at <a class="accent-link" href="building/index.html#stan">Stan AI</a>, where I built a way for an AI agent to reuse plans that had worked before. That cut inference cost and latency by nearly 30% each.</p>
+						<section aria-labelledby="current-work">
+							<h2 class="section-label" id="current-work">What I’m working on</h2>
+							<p>At <a class="accent-link" href="building/index.html#eeg">NeurotechUofT</a>, I work on EEG neurofeedback with researchers at the Krembil Brain Institute. I clean EEG recordings and extract features from different frequency bands.</p>
 
-						<p>At 14, I interned at <a class="accent-link" href="https://www.logisense.com/">LogiSense</a>, where I worked on data imports. That experience led me to found <a class="accent-link" href="building/index.html#tablingos">Tablingos</a>, a data migration platform funded by Microsoft.</p>
+							<p>What draws me to neural interfaces is the possibility of giving someone control of a physical device using signals from their brain. I want to understand how to make that control reliable when the signals themselves are noisy and constantly changing.</p>
 
-						<p>I’ve also worked on Nokia’s security team and built <a class="accent-link" href="building/index.html#pocket">Pocket Prosthetic</a>, an iPhone app for scanning residual limbs.</p>
+							<p>At <a class="accent-link" href="building/index.html#gait">Holland Bloorview’s PROPEL Lab</a> in Toronto, I wrote an algorithm to detect steps and estimate stride timing from two ankle sensors. The tricky part was getting it to work even when someone put the sensors on at a different angle each morning.</p>
 
-						<p>Outside of work, I perform in Skule Nite, teach programming through <a class="accent-link" href="https://oakvillecoders.ca/">Oakville Coders</a> and take <a class="accent-link" href="photos/index.html">photos</a>. I’m into swimming, MMA and magic tricks.</p>
+							<p>I’d like to explore a similar question in robotics. How well does a controller trained in simulation work when it has to rely on real sensors?</p>
+						</section>
+
+						<section aria-labelledby="about-me">
+							<h2 class="section-label" id="about-me">A little more about me</h2>
+							<p>At 14, I interned at <a class="accent-link" href="https://www.logisense.com/">LogiSense</a>, where I worked on data imports. That experience led me to found <a class="accent-link" href="building/index.html#tablingos">Tablingos</a>, a data migration platform funded by Microsoft.</p>
+
+							<p>I also interned on Nokia’s security team and spent the summer of 2026 at <a class="accent-link" href="building/index.html#stan">Stan AI</a>, working on agent memory, retrieval and evaluation.</p>
+
+							<p>In high school, I co-authored a <a class="accent-link" href="https://drive.google.com/file/d/13_mV8QIK9et7CNBK_AAbZibdZFb1-7HL/view" target="_blank" rel="noreferrer">research manuscript</a> on urban heat islands and monarch butterfly populations. Our team received the CCUNESCO Award.</p>
+
+							<p>Outside of work, I perform in <a class="accent-link" href="https://skulenite.skule.ca/">Skule Nite</a>, an annual show of music and sketch comedy created by engineering students at the University of Toronto. I also teach programming through <a class="accent-link" href="https://oakvillecoders.ca/">Oakville Coders</a> and take <a class="accent-link" href="photos/index.html">photos</a>. I’m into swimming, MMA and magic tricks.</p>
+						</section>
 					</div>
 
 					<aside class="side-col">
@@ -85,12 +168,12 @@
 				<section>
 					<h2 class="section-label">In the long run, I want to</h2>
 					<ul class="manifesto">
-						<li>work on technology that empowers people to do good</li>
-						<li>build safe, interpretable AGI</li>
-						<li>understand how the universe works</li>
-						<li>maximize human healthspan</li>
-						<li>learn from and work with cool people who love life</li>
-						<li>act on Broadway</li>
+						<li>Work on technology that empowers people to do good</li>
+						<li>Build safe, interpretable AGI</li>
+						<li>Understand how the universe works</li>
+						<li>Maximize human healthspan</li>
+						<li>Learn from and work with cool people who love life</li>
+						<li>Act on Broadway</li>
 					</ul>
 				</section>
 
